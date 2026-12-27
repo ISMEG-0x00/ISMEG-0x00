@@ -15,7 +15,7 @@
 <br>
 <br>
 
-## Skills & Tools 🛠️
+## Skills & Tools 
 
 ### Reconnaissance & Information Gathering 
 <div>
